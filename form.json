@@ -1,0 +1,1 @@
+[{"name": "username", "type": "text", "value": "Enter your username"}, {"name": "password", "type": "password", "value": "Enter your password"}, {"name": "terms", "type": "checkbox", "value": null}, {"name": null, "type": "submit", "value": "Submit"}, {"name": "options", "type": null, "value": ["option1", "option2", "option3"]}]
